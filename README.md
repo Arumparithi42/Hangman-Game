@@ -1,4 +1,5 @@
 -- Hangman Game --
+
 Rules :
   1.	Hidden word is initially displayed as dashes(_).
   2.	User is to find all the letters of the word within a limited number of chances to win the game.
